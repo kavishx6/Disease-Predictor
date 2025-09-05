@@ -1,0 +1,38 @@
+# SymptoScan Project Files
+
+This ZIP contains everything needed to run SymptoScan on any computer.
+
+## 📂 What's Included:
+
+- `backend/` - Django REST API with ML model
+- `frontend/` - React application (source code)
+- `setup.sh` - Automated setup for macOS/Linux
+- `setup.bat` - Automated setup for Windows
+- `DEPLOYMENT_GUIDE.md` - Detailed setup instructions
+- `README.md` - Project overview
+
+## 🚀 Quick Setup:
+
+### Windows Users:
+1. Double-click `setup.bat`
+2. Follow the prompts
+
+### macOS/Linux Users:
+1. Open Terminal in this folder
+2. Run: `./setup.sh`
+
+### Manual Setup:
+See `DEPLOYMENT_GUIDE.md` for step-by-step instructions.
+
+## 📞 After Setup:
+
+1. Start backend: `cd backend && python manage.py runserver 8081`
+2. Start frontend: `cd backend && python spa_server.py`
+3. Visit: http://localhost:3002
+
+## 🔐 Admin Access:
+- URL: http://localhost:8081/admin
+- Username: symptoadmin
+- Password: 123456
+
+Enjoy using SymptoScan! 🎉
